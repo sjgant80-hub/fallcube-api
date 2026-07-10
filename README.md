@@ -212,11 +212,11 @@ Files are automatically categorized by extension on upload.
 | `archive` | zip, tar, gz, rar, 7z, bz2 |
 | `data` | json, csv, xml, parquet, sqlite, db |
 
-## Pricing Tiers
+## Access Tiers
 
-| Tier | Storage | Requests/month | Price |
+| Tier | Storage | Requests/month | Access |
 |---|---|---|---|
-| **Free** | 100 MB | 100 | $0 |
+| **Free** | 100 MB | 100 | TBA |
 | **Pro** | 10 GB | 10,000 | Contact |
 | **Business** | 100 GB | Unlimited | Contact |
 

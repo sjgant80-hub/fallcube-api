@@ -190,9 +190,9 @@ curl -X POST "https://fallcube-api.p.rapidapi.com/files/{file_id}/analyze" \
   -d '{"quality": "best", "prompt": "Extract all financial figures and key dates"}'
 ```
 
-## Pricing Table
+## Access Table
 
-| Feature              | BASIC (Free)      | PRO ($29/mo)       | ULTRA ($99/mo)      | MEGA (Custom)      |
+| Feature              | BASIC (Free)      | PRO (TBA)       | ULTRA (TBA)      | MEGA (Custom)      |
 |----------------------|-------------------|--------------------|---------------------|---------------------|
 | Requests / month     | 100               | 10,000             | Unlimited           | Unlimited           |
 | Requests / day       | 100               | 10,000             | Unlimited           | Unlimited           |
